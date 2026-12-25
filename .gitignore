@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+._*
+
+# Swift / SwiftPM / Xcode
+.build/
+.swiftpm/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcodeproj/project.xcworkspace/
+
+# Node / Bun / Auth Gateway
+node_modules/
+data/
+*.db
+*.db-shm
+*.db-wal
+.env
+*.env
+*.log

@@ -1,0 +1,23 @@
+[Unit]
+Description=OpenCode Remote Auth Gateway (127.0.0.1:8080)
+After=network-online.target opencode.service
+Wants=opencode.service
+
+[Service]
+Type=simple
+User=opencode
+Group=opencode
+WorkingDirectory=/opt/opencode-gateway
+EnvironmentFile=/etc/opencode/gateway.env
+ExecStart=/usr/local/bin/bun run src/index.ts
+Restart=always
+RestartSec=2
+
+MemoryMax=192M
+LimitNOFILE=8192
+
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

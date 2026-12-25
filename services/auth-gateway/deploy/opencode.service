@@ -1,0 +1,27 @@
+[Unit]
+Description=OpenCode v2 API Server (loopback-only, 127.0.0.1:4096)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=opencode
+Group=opencode
+WorkingDirectory=/data/opencode-workspace
+Environment=HOME=/home/opencode
+Environment=PATH=/home/opencode/.opencode/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+EnvironmentFile=/etc/opencode/opencode.env
+ExecStart=/home/opencode/.opencode/bin/opencode serve --hostname 127.0.0.1 --port 4096
+Restart=always
+RestartSec=3
+
+# 2C2G 资源保护：限制最大内存占用，避免影响同机服务
+MemoryHigh=512M
+MemoryMax=768M
+LimitNOFILE=8192
+
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

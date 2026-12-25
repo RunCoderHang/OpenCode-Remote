@@ -1,0 +1,1006 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3A4C03690B6C7644AF2F6B80 /* AuthModels.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = C447E7D3AE0648E2D16639DB /* AuthModels.swift */; };
+		A2C4147BB6713615BFFCA4FA /* JSONValue.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = A37BF92B4FFD32CE93217F4C /* JSONValue.swift */; };
+		20A5F5E75C9F27AE151D7785 /* OpenCodeModels.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = F337EA6581BD45BCE10ADD19 /* OpenCodeModels.swift */; };
+		60A901EDFF750E08364C87CB /* OpenCodeAPIClient.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = CA3A305E1D89FCA396DD05FB /* OpenCodeAPIClient.swift */; };
+		A07C648E90082538F8C185AD /* PTYSessionController.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = 3FB3039B24AD9834C40EE33B /* PTYSessionController.swift */; };
+		8E30EB303D6A936F9B1180DD /* SSEParser.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = 0723B11A4CC3C9275EC52C2D /* SSEParser.swift */; };
+		D68EC3C980EBB3A7B5FCAE3A /* BiometricLockManager.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = F2CA67B29E6CE537D95F8863 /* BiometricLockManager.swift */; };
+		3BAB3CF647D8D43477AB22CC /* CredentialStore.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = 4495754DFE105EE762FCE154 /* CredentialStore.swift */; };
+		E72E66EEC2E8D2B274DEA960 /* RiskClassifier.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = 7C3587B71A050DBE8E2B53AB /* RiskClassifier.swift */; };
+		E93B26CA92802506B6A20F75 /* AppStore.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = 1E8C862FCA22B95ACFCF9A39 /* AppStore.swift */; };
+		2619A1366459C555A54A4A74 /* AppLogger.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = B066E0C72E171DFF144F48DC /* AppLogger.swift */; };
+		B01438931B3BB699FC9DED14 /* DiffParser.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = 33481357D1A29DFFC310B8B0 /* DiffParser.swift */; };
+		274A860122C75F424241B63B /* LocalCacheStore.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = 78BAF551BEE6C8B30781BDF2 /* LocalCacheStore.swift */; };
+		479A4F3BCF33937128089279 /* PermissionNotificationCenter.swift in Core-macOS */ = {isa = PBXBuildFile; fileRef = E8CAF50CCC4DEC56653C0003 /* PermissionNotificationCenter.swift */; };
+		0D120A274E31C757FAADEAB5 /* AuthModels.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = C447E7D3AE0648E2D16639DB /* AuthModels.swift */; };
+		D41F3F3A776248F0D978318C /* JSONValue.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = A37BF92B4FFD32CE93217F4C /* JSONValue.swift */; };
+		32A5097D0394329EC2AC5E41 /* OpenCodeModels.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = F337EA6581BD45BCE10ADD19 /* OpenCodeModels.swift */; };
+		859BFA8D80C0CF32D4E2F200 /* OpenCodeAPIClient.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = CA3A305E1D89FCA396DD05FB /* OpenCodeAPIClient.swift */; };
+		F3860C6BA1470D4556EAACFB /* PTYSessionController.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = 3FB3039B24AD9834C40EE33B /* PTYSessionController.swift */; };
+		0765A8A632504161F0B50B93 /* SSEParser.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = 0723B11A4CC3C9275EC52C2D /* SSEParser.swift */; };
+		E634D56E7E303C964BE15D61 /* BiometricLockManager.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = F2CA67B29E6CE537D95F8863 /* BiometricLockManager.swift */; };
+		3987E06A9FD7187DE6F346AE /* CredentialStore.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = 4495754DFE105EE762FCE154 /* CredentialStore.swift */; };
+		BF056B76855A8D59F07E5E86 /* RiskClassifier.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = 7C3587B71A050DBE8E2B53AB /* RiskClassifier.swift */; };
+		4FC3B794E9C5A89A9CEC6109 /* AppStore.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = 1E8C862FCA22B95ACFCF9A39 /* AppStore.swift */; };
+		A11B57CAB45DEEBE6CC434E8 /* AppLogger.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = B066E0C72E171DFF144F48DC /* AppLogger.swift */; };
+		63062D44B8580DA4668EE67F /* DiffParser.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = 33481357D1A29DFFC310B8B0 /* DiffParser.swift */; };
+		EE0736BF8291CE1C8DAEDE17 /* LocalCacheStore.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = 78BAF551BEE6C8B30781BDF2 /* LocalCacheStore.swift */; };
+		B4DEC252EFB552D9A484849F /* PermissionNotificationCenter.swift in Core-iOS */ = {isa = PBXBuildFile; fileRef = E8CAF50CCC4DEC56653C0003 /* PermissionNotificationCenter.swift */; };
+		25009D2FD1F408D61548412C /* BiometricUnlockView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = 6CF75203E9D7F85540D6C50A /* BiometricUnlockView.swift */; };
+		B2A578E4F005B270B995EBAA /* LoginView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = 5C7E8F5F5889F3A382C07276 /* LoginView.swift */; };
+		B7D0CF9F6928FE34F12AC926 /* ServerSetupView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = B8E31AFA8D525687A8384B32 /* ServerSetupView.swift */; };
+		8BB5B7F268193EF62CCC1BF2 /* ChatDetailView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = 02A0BD724E73BD560C8B8E32 /* ChatDetailView.swift */; };
+		FE5C61AFBF1A32E926708861 /* ComposerView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = 40BB32ECF02C4E5EBBBEBAED /* ComposerView.swift */; };
+		451ABD8E2DA893701E9E8E05 /* DiffBlockView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = F4194A05BA435DE73293E2BF /* DiffBlockView.swift */; };
+		7A0440D9575E22C1E1B7D6E3 /* MessageRowView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = BCCC85B8DB02732B939B79D8 /* MessageRowView.swift */; };
+		58D2A3B1EB6CC66039EB9C73 /* TodoProgressBarView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = 1CF6DA9452C07168AF47E7B4 /* TodoProgressBarView.swift */; };
+		CCCD3AAE2EB3B088F4B6ECF0 /* ToolCallCardView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = 1E290C9DC795252E1513A73C /* ToolCallCardView.swift */; };
+		A8B64A7562CFB747049D97BC /* FileBrowserView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = EFBDB69510C38DDBC011BFA1 /* FileBrowserView.swift */; };
+		5F94F460403D7D62FB937E6A /* GitChangesView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = 4C668EDBE8748637FF9FE86B /* GitChangesView.swift */; };
+		028EC44CCADAFE3039E783E2 /* InspectorPaneView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = B7ACEBC4AD5890B7FD1768EF /* InspectorPaneView.swift */; };
+		426A32224E9A511FA318FCAD /* TerminalPaneView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = A933EDF394EB71DEAE04BDDD /* TerminalPaneView.swift */; };
+		329A8BACAFA896522C3C3223 /* CommandPaletteSheet.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = 184FE66AEEF025D4406C28FE /* CommandPaletteSheet.swift */; };
+		294CDD0C9DA7B20365640FBB /* MainWorkspaceView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = C92C1ADD80C34C68AFEDA940 /* MainWorkspaceView.swift */; };
+		FA17F09885B68E0E1BDCDEA7 /* NewSessionSheet.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = 76A306B0A3F8589FA470A0B2 /* NewSessionSheet.swift */; };
+		4C11830DCD2031697BE14552 /* SidebarView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = DA107E5DF9B12478AE89A4EA /* SidebarView.swift */; };
+		6C9C0EF4530671BA92364434 /* PermissionApprovalSheet.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = 8C4BF2D0AADA7E0DDE26C7E5 /* PermissionApprovalSheet.swift */; };
+		BA85E5C3D300B16BBD142071 /* RootView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = E4CB5F8952E415D1B392CF89 /* RootView.swift */; };
+		F30B1D1CD3BF441EBEEBC807 /* SettingsView.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = 60132BF8EB5EB8E39E79DE30 /* SettingsView.swift */; };
+		896B7F28D04B6DF525A64B2B /* Theme.swift in UI-macOS */ = {isa = PBXBuildFile; fileRef = 483F73198B7887252F9A8648 /* Theme.swift */; };
+		283AE1CBA713528380FC938A /* BiometricUnlockView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = 6CF75203E9D7F85540D6C50A /* BiometricUnlockView.swift */; };
+		04B0F09AE811F81040D15376 /* LoginView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = 5C7E8F5F5889F3A382C07276 /* LoginView.swift */; };
+		5AD14B23BA94D7EF4A834014 /* ServerSetupView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = B8E31AFA8D525687A8384B32 /* ServerSetupView.swift */; };
+		5D52477C1938DA3B76A38557 /* ChatDetailView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = 02A0BD724E73BD560C8B8E32 /* ChatDetailView.swift */; };
+		CF55BC7DC605CFFCABFB394A /* ComposerView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = 40BB32ECF02C4E5EBBBEBAED /* ComposerView.swift */; };
+		E0E6E3D6E8010D11E657D418 /* DiffBlockView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = F4194A05BA435DE73293E2BF /* DiffBlockView.swift */; };
+		14618C93CD020EC1D1E522F3 /* MessageRowView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = BCCC85B8DB02732B939B79D8 /* MessageRowView.swift */; };
+		F06F18D0702FFB56598E0B21 /* TodoProgressBarView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = 1CF6DA9452C07168AF47E7B4 /* TodoProgressBarView.swift */; };
+		1722D9698AE214C3DB54B988 /* ToolCallCardView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = 1E290C9DC795252E1513A73C /* ToolCallCardView.swift */; };
+		908827F4AAA64D6F32FB5508 /* FileBrowserView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = EFBDB69510C38DDBC011BFA1 /* FileBrowserView.swift */; };
+		3BDCF4F286EF8928AA431459 /* GitChangesView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = 4C668EDBE8748637FF9FE86B /* GitChangesView.swift */; };
+		82077FD6994D51B7F04CC55F /* InspectorPaneView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = B7ACEBC4AD5890B7FD1768EF /* InspectorPaneView.swift */; };
+		AF5B43A58B3561127FA6A9A4 /* TerminalPaneView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = A933EDF394EB71DEAE04BDDD /* TerminalPaneView.swift */; };
+		6EAF65CE1D1AD2EB87AA2552 /* CommandPaletteSheet.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = 184FE66AEEF025D4406C28FE /* CommandPaletteSheet.swift */; };
+		D89215F1806E9F09BF7F036A /* MainWorkspaceView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = C92C1ADD80C34C68AFEDA940 /* MainWorkspaceView.swift */; };
+		79A875473C8CD881F192B0A5 /* NewSessionSheet.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = 76A306B0A3F8589FA470A0B2 /* NewSessionSheet.swift */; };
+		31576CE25041EC1F2796534F /* SidebarView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = DA107E5DF9B12478AE89A4EA /* SidebarView.swift */; };
+		02FB8B0223C378283175A5AE /* PermissionApprovalSheet.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = 8C4BF2D0AADA7E0DDE26C7E5 /* PermissionApprovalSheet.swift */; };
+		CD67A514F57CEF4CFF5C1E78 /* RootView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = E4CB5F8952E415D1B392CF89 /* RootView.swift */; };
+		F874375CF69638D3AA908321 /* SettingsView.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = 60132BF8EB5EB8E39E79DE30 /* SettingsView.swift */; };
+		E8F6C3CF009294DC78072F54 /* Theme.swift in UI-iOS */ = {isa = PBXBuildFile; fileRef = 483F73198B7887252F9A8648 /* Theme.swift */; };
+		56FB2019290BB7E4D1888E9C /* OpenCodeRemoteMainApp.swift in App-macOS-Src */ = {isa = PBXBuildFile; fileRef = E345CD22DB469CCBF2E57C42 /* OpenCodeRemoteMainApp.swift */; };
+		EDD272F071F7395A7A583EAD /* OpenCodeRemoteMainApp.swift in App-iOS-Src */ = {isa = PBXBuildFile; fileRef = E345CD22DB469CCBF2E57C42 /* OpenCodeRemoteMainApp.swift */; };
+		6784AF7E2F94D0354802C25F /* Assets.xcassets in App-macOS-Res */ = {isa = PBXBuildFile; fileRef = C146787F3D8A033A7A311259 /* Assets.xcassets */; };
+		E9A6CDC9FD706DE11007E281 /* Assets.xcassets in App-iOS-Res */ = {isa = PBXBuildFile; fileRef = C146787F3D8A033A7A311259 /* Assets.xcassets */; };
+		BB0CF95D35D3690EB32FBC36 /* libOpenCodeRemoteCore_macOS.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 505872BCA8DD2B6D70273ACF /* libOpenCodeRemoteCore_macOS.a */; };
+		0186428C0472E3AC6221BF2D /* libOpenCodeRemoteUI_macOS.a in Frameworks */ = {isa = PBXBuildFile; fileRef = FC9440E6B7B774284B0B8C41 /* libOpenCodeRemoteUI_macOS.a */; };
+		40B1381B1B726D9991DA094F /* libOpenCodeRemoteCore_iOS.a in Frameworks */ = {isa = PBXBuildFile; fileRef = BB8FD6D894C0E134F8F8FDB2 /* libOpenCodeRemoteCore_iOS.a */; };
+		7F4FFBC2C4FFB068E11AA00D /* libOpenCodeRemoteUI_iOS.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 3F9AC494F962B3CCFFE8B7F9 /* libOpenCodeRemoteUI_iOS.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7461C8BAFEEA2B7B9CE78ABC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA35446DF018CC5F730D278B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BD70BACCD62A35A84E4BE59F;
+			remoteInfo = "OpenCodeRemoteCore-macOS";
+		};
+		F2024C4A0230959E6805B461 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA35446DF018CC5F730D278B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BD70BACCD62A35A84E4BE59F;
+			remoteInfo = "OpenCodeRemoteCore-macOS";
+		};
+		90B842EFC86C36CBD951C76E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA35446DF018CC5F730D278B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D64249522A33C55B6D51229;
+			remoteInfo = "OpenCodeRemoteUI-macOS";
+		};
+		EE11F0610096729EB0830221 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA35446DF018CC5F730D278B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4C741B4ACC948D31142674F6;
+			remoteInfo = "OpenCodeRemoteCore-iOS";
+		};
+		66C72106A44790877ACB13A2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA35446DF018CC5F730D278B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4C741B4ACC948D31142674F6;
+			remoteInfo = "OpenCodeRemoteCore-iOS";
+		};
+		78BDA7776AE8C5F651896CA2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA35446DF018CC5F730D278B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 61CA74036AB712419B59C137;
+			remoteInfo = "OpenCodeRemoteUI-iOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C447E7D3AE0648E2D16639DB /* AuthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AuthModels.swift; path = Sources/OpenCodeRemoteCore/Models/AuthModels.swift; sourceTree = SOURCE_ROOT; };
+		A37BF92B4FFD32CE93217F4C /* JSONValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = JSONValue.swift; path = Sources/OpenCodeRemoteCore/Models/JSONValue.swift; sourceTree = SOURCE_ROOT; };
+		F337EA6581BD45BCE10ADD19 /* OpenCodeModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OpenCodeModels.swift; path = Sources/OpenCodeRemoteCore/Models/OpenCodeModels.swift; sourceTree = SOURCE_ROOT; };
+		CA3A305E1D89FCA396DD05FB /* OpenCodeAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OpenCodeAPIClient.swift; path = Sources/OpenCodeRemoteCore/Networking/OpenCodeAPIClient.swift; sourceTree = SOURCE_ROOT; };
+		3FB3039B24AD9834C40EE33B /* PTYSessionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PTYSessionController.swift; path = Sources/OpenCodeRemoteCore/Networking/PTYSessionController.swift; sourceTree = SOURCE_ROOT; };
+		0723B11A4CC3C9275EC52C2D /* SSEParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SSEParser.swift; path = Sources/OpenCodeRemoteCore/Networking/SSEParser.swift; sourceTree = SOURCE_ROOT; };
+		F2CA67B29E6CE537D95F8863 /* BiometricLockManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BiometricLockManager.swift; path = Sources/OpenCodeRemoteCore/Security/BiometricLockManager.swift; sourceTree = SOURCE_ROOT; };
+		4495754DFE105EE762FCE154 /* CredentialStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CredentialStore.swift; path = Sources/OpenCodeRemoteCore/Security/CredentialStore.swift; sourceTree = SOURCE_ROOT; };
+		7C3587B71A050DBE8E2B53AB /* RiskClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RiskClassifier.swift; path = Sources/OpenCodeRemoteCore/Security/RiskClassifier.swift; sourceTree = SOURCE_ROOT; };
+		1E8C862FCA22B95ACFCF9A39 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppStore.swift; path = Sources/OpenCodeRemoteCore/Store/AppStore.swift; sourceTree = SOURCE_ROOT; };
+		B066E0C72E171DFF144F48DC /* AppLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppLogger.swift; path = Sources/OpenCodeRemoteCore/Utilities/AppLogger.swift; sourceTree = SOURCE_ROOT; };
+		33481357D1A29DFFC310B8B0 /* DiffParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiffParser.swift; path = Sources/OpenCodeRemoteCore/Utilities/DiffParser.swift; sourceTree = SOURCE_ROOT; };
+		78BAF551BEE6C8B30781BDF2 /* LocalCacheStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LocalCacheStore.swift; path = Sources/OpenCodeRemoteCore/Utilities/LocalCacheStore.swift; sourceTree = SOURCE_ROOT; };
+		E8CAF50CCC4DEC56653C0003 /* PermissionNotificationCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PermissionNotificationCenter.swift; path = Sources/OpenCodeRemoteCore/Utilities/PermissionNotificationCenter.swift; sourceTree = SOURCE_ROOT; };
+		6CF75203E9D7F85540D6C50A /* BiometricUnlockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BiometricUnlockView.swift; path = Sources/OpenCodeRemoteUI/Auth/BiometricUnlockView.swift; sourceTree = SOURCE_ROOT; };
+		5C7E8F5F5889F3A382C07276 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LoginView.swift; path = Sources/OpenCodeRemoteUI/Auth/LoginView.swift; sourceTree = SOURCE_ROOT; };
+		B8E31AFA8D525687A8384B32 /* ServerSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ServerSetupView.swift; path = Sources/OpenCodeRemoteUI/Auth/ServerSetupView.swift; sourceTree = SOURCE_ROOT; };
+		02A0BD724E73BD560C8B8E32 /* ChatDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChatDetailView.swift; path = Sources/OpenCodeRemoteUI/Chat/ChatDetailView.swift; sourceTree = SOURCE_ROOT; };
+		40BB32ECF02C4E5EBBBEBAED /* ComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ComposerView.swift; path = Sources/OpenCodeRemoteUI/Chat/ComposerView.swift; sourceTree = SOURCE_ROOT; };
+		F4194A05BA435DE73293E2BF /* DiffBlockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DiffBlockView.swift; path = Sources/OpenCodeRemoteUI/Chat/DiffBlockView.swift; sourceTree = SOURCE_ROOT; };
+		BCCC85B8DB02732B939B79D8 /* MessageRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MessageRowView.swift; path = Sources/OpenCodeRemoteUI/Chat/MessageRowView.swift; sourceTree = SOURCE_ROOT; };
+		1CF6DA9452C07168AF47E7B4 /* TodoProgressBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TodoProgressBarView.swift; path = Sources/OpenCodeRemoteUI/Chat/TodoProgressBarView.swift; sourceTree = SOURCE_ROOT; };
+		1E290C9DC795252E1513A73C /* ToolCallCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ToolCallCardView.swift; path = Sources/OpenCodeRemoteUI/Chat/ToolCallCardView.swift; sourceTree = SOURCE_ROOT; };
+		EFBDB69510C38DDBC011BFA1 /* FileBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FileBrowserView.swift; path = Sources/OpenCodeRemoteUI/Inspector/FileBrowserView.swift; sourceTree = SOURCE_ROOT; };
+		4C668EDBE8748637FF9FE86B /* GitChangesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GitChangesView.swift; path = Sources/OpenCodeRemoteUI/Inspector/GitChangesView.swift; sourceTree = SOURCE_ROOT; };
+		B7ACEBC4AD5890B7FD1768EF /* InspectorPaneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InspectorPaneView.swift; path = Sources/OpenCodeRemoteUI/Inspector/InspectorPaneView.swift; sourceTree = SOURCE_ROOT; };
+		A933EDF394EB71DEAE04BDDD /* TerminalPaneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TerminalPaneView.swift; path = Sources/OpenCodeRemoteUI/Inspector/TerminalPaneView.swift; sourceTree = SOURCE_ROOT; };
+		184FE66AEEF025D4406C28FE /* CommandPaletteSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CommandPaletteSheet.swift; path = Sources/OpenCodeRemoteUI/Main/CommandPaletteSheet.swift; sourceTree = SOURCE_ROOT; };
+		C92C1ADD80C34C68AFEDA940 /* MainWorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MainWorkspaceView.swift; path = Sources/OpenCodeRemoteUI/Main/MainWorkspaceView.swift; sourceTree = SOURCE_ROOT; };
+		76A306B0A3F8589FA470A0B2 /* NewSessionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NewSessionSheet.swift; path = Sources/OpenCodeRemoteUI/Main/NewSessionSheet.swift; sourceTree = SOURCE_ROOT; };
+		DA107E5DF9B12478AE89A4EA /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SidebarView.swift; path = Sources/OpenCodeRemoteUI/Main/SidebarView.swift; sourceTree = SOURCE_ROOT; };
+		8C4BF2D0AADA7E0DDE26C7E5 /* PermissionApprovalSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PermissionApprovalSheet.swift; path = Sources/OpenCodeRemoteUI/Permission/PermissionApprovalSheet.swift; sourceTree = SOURCE_ROOT; };
+		E4CB5F8952E415D1B392CF89 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = Sources/OpenCodeRemoteUI/RootView.swift; sourceTree = SOURCE_ROOT; };
+		60132BF8EB5EB8E39E79DE30 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = Sources/OpenCodeRemoteUI/Settings/SettingsView.swift; sourceTree = SOURCE_ROOT; };
+		483F73198B7887252F9A8648 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Theme.swift; path = Sources/OpenCodeRemoteUI/Theme.swift; sourceTree = SOURCE_ROOT; };
+		E345CD22DB469CCBF2E57C42 /* OpenCodeRemoteMainApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OpenCodeRemoteMainApp.swift; path = Sources/OpenCodeRemoteApp/OpenCodeRemoteMainApp.swift; sourceTree = SOURCE_ROOT; };
+		6043BFD0C2CDE4756B9921FB /* OpenCodeRemoteCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OpenCodeRemoteCoreTests.swift; path = Tests/OpenCodeRemoteCoreTests/OpenCodeRemoteCoreTests.swift; sourceTree = SOURCE_ROOT; };
+		C146787F3D8A033A7A311259 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = AppResources/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		9C52BF2895CFA5AC23D5CA5C /* macOS-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "macOS-Info.plist"; path = "AppResources/macOS-Info.plist"; sourceTree = SOURCE_ROOT; };
+		8429FD134032E0AED7BB6A78 /* iOS-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "iOS-Info.plist"; path = "AppResources/iOS-Info.plist"; sourceTree = SOURCE_ROOT; };
+		CFF53D36BF1EF4192201345F /* OpenCodeRemote-macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = "OpenCodeRemote-macOS.entitlements"; path = "AppResources/OpenCodeRemote-macOS.entitlements"; sourceTree = SOURCE_ROOT; };
+		505872BCA8DD2B6D70273ACF /* libOpenCodeRemoteCore_macOS.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libOpenCodeRemoteCore_macOS.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC9440E6B7B774284B0B8C41 /* libOpenCodeRemoteUI_macOS.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libOpenCodeRemoteUI_macOS.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		52E71F776F257100E8C60D1D /* OpenCode Remote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "OpenCode Remote.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB8FD6D894C0E134F8F8FDB2 /* libOpenCodeRemoteCore_iOS.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libOpenCodeRemoteCore_iOS.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F9AC494F962B3CCFFE8B7F9 /* libOpenCodeRemoteUI_iOS.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libOpenCodeRemoteUI_iOS.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		8424D9752612E26F60A788CF /* OpenCode Remote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "OpenCode Remote.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		71F31D1E7510CB0B26B9A8BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB0CF95D35D3690EB32FBC36 /* libOpenCodeRemoteCore_macOS.a in Frameworks */,
+				0186428C0472E3AC6221BF2D /* libOpenCodeRemoteUI_macOS.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		32738C438764AA702D3421DE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40B1381B1B726D9991DA094F /* libOpenCodeRemoteCore_iOS.a in Frameworks */,
+				7F4FFBC2C4FFB068E11AA00D /* libOpenCodeRemoteUI_iOS.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A7B712FB71E1C6B0944AB53F = {
+			isa = PBXGroup;
+			children = (
+				2351A04DF32867EEC398F23F /* Sources */,
+				6610EEB8C740155103433473 /* AppResources */,
+				57A8E19B67DDFB6BB7CA3BA8 /* Tests */,
+				E46AA1DB3DBB3390E5B137CF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E46AA1DB3DBB3390E5B137CF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				505872BCA8DD2B6D70273ACF /* libOpenCodeRemoteCore_macOS.a */,
+				FC9440E6B7B774284B0B8C41 /* libOpenCodeRemoteUI_macOS.a */,
+				52E71F776F257100E8C60D1D /* OpenCode Remote.app */,
+				BB8FD6D894C0E134F8F8FDB2 /* libOpenCodeRemoteCore_iOS.a */,
+				3F9AC494F962B3CCFFE8B7F9 /* libOpenCodeRemoteUI_iOS.a */,
+				8424D9752612E26F60A788CF /* OpenCode Remote.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6610EEB8C740155103433473 /* AppResources */ = {
+			isa = PBXGroup;
+			children = (
+				C146787F3D8A033A7A311259 /* Assets.xcassets */,
+				CFF53D36BF1EF4192201345F /* OpenCodeRemote-macOS.entitlements */,
+				8429FD134032E0AED7BB6A78 /* iOS-Info.plist */,
+				9C52BF2895CFA5AC23D5CA5C /* macOS-Info.plist */,
+			);
+			name = AppResources;
+			sourceTree = "<group>";
+		};
+		2351A04DF32867EEC398F23F /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				540F3F0AA94377FB9D78C940 /* OpenCodeRemoteApp */,
+				FE1E5CA32C6EAB2FB7828E55 /* OpenCodeRemoteCore */,
+				BD55C79DA916F9F3AB27F4F3 /* OpenCodeRemoteUI */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		540F3F0AA94377FB9D78C940 /* OpenCodeRemoteApp */ = {
+			isa = PBXGroup;
+			children = (
+				E345CD22DB469CCBF2E57C42 /* OpenCodeRemoteMainApp.swift */,
+			);
+			name = OpenCodeRemoteApp;
+			sourceTree = "<group>";
+		};
+		FE1E5CA32C6EAB2FB7828E55 /* OpenCodeRemoteCore */ = {
+			isa = PBXGroup;
+			children = (
+				942066533EDC7F546FC352DB /* Models */,
+				4F2F6561D3F7CE9E0F6E0B13 /* Networking */,
+				68B07DA15C72FB64A26F0A47 /* Security */,
+				73D96C4ED74E4228DFF98BB2 /* Store */,
+				92F0DB7B22F3B7845094280F /* Utilities */,
+			);
+			name = OpenCodeRemoteCore;
+			sourceTree = "<group>";
+		};
+		942066533EDC7F546FC352DB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C447E7D3AE0648E2D16639DB /* AuthModels.swift */,
+				A37BF92B4FFD32CE93217F4C /* JSONValue.swift */,
+				F337EA6581BD45BCE10ADD19 /* OpenCodeModels.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		4F2F6561D3F7CE9E0F6E0B13 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				CA3A305E1D89FCA396DD05FB /* OpenCodeAPIClient.swift */,
+				3FB3039B24AD9834C40EE33B /* PTYSessionController.swift */,
+				0723B11A4CC3C9275EC52C2D /* SSEParser.swift */,
+			);
+			name = Networking;
+			sourceTree = "<group>";
+		};
+		68B07DA15C72FB64A26F0A47 /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				F2CA67B29E6CE537D95F8863 /* BiometricLockManager.swift */,
+				4495754DFE105EE762FCE154 /* CredentialStore.swift */,
+				7C3587B71A050DBE8E2B53AB /* RiskClassifier.swift */,
+			);
+			name = Security;
+			sourceTree = "<group>";
+		};
+		73D96C4ED74E4228DFF98BB2 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				1E8C862FCA22B95ACFCF9A39 /* AppStore.swift */,
+			);
+			name = Store;
+			sourceTree = "<group>";
+		};
+		92F0DB7B22F3B7845094280F /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B066E0C72E171DFF144F48DC /* AppLogger.swift */,
+				33481357D1A29DFFC310B8B0 /* DiffParser.swift */,
+				78BAF551BEE6C8B30781BDF2 /* LocalCacheStore.swift */,
+				E8CAF50CCC4DEC56653C0003 /* PermissionNotificationCenter.swift */,
+			);
+			name = Utilities;
+			sourceTree = "<group>";
+		};
+		BD55C79DA916F9F3AB27F4F3 /* OpenCodeRemoteUI */ = {
+			isa = PBXGroup;
+			children = (
+				D73C9BD9C8602299AB55A2F5 /* Auth */,
+				0ED2B06D61AEB27230AEC135 /* Chat */,
+				52CF92D333BC3BF7EC073B8A /* Inspector */,
+				F7D0B4969C98AB8E98A07259 /* Main */,
+				41D7EDFCDECDE12AD8CA9546 /* Permission */,
+				10EEC825F68423634341BC05 /* Settings */,
+				E4CB5F8952E415D1B392CF89 /* RootView.swift */,
+				483F73198B7887252F9A8648 /* Theme.swift */,
+			);
+			name = OpenCodeRemoteUI;
+			sourceTree = "<group>";
+		};
+		D73C9BD9C8602299AB55A2F5 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				6CF75203E9D7F85540D6C50A /* BiometricUnlockView.swift */,
+				5C7E8F5F5889F3A382C07276 /* LoginView.swift */,
+				B8E31AFA8D525687A8384B32 /* ServerSetupView.swift */,
+			);
+			name = Auth;
+			sourceTree = "<group>";
+		};
+		0ED2B06D61AEB27230AEC135 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				02A0BD724E73BD560C8B8E32 /* ChatDetailView.swift */,
+				40BB32ECF02C4E5EBBBEBAED /* ComposerView.swift */,
+				F4194A05BA435DE73293E2BF /* DiffBlockView.swift */,
+				BCCC85B8DB02732B939B79D8 /* MessageRowView.swift */,
+				1CF6DA9452C07168AF47E7B4 /* TodoProgressBarView.swift */,
+				1E290C9DC795252E1513A73C /* ToolCallCardView.swift */,
+			);
+			name = Chat;
+			sourceTree = "<group>";
+		};
+		52CF92D333BC3BF7EC073B8A /* Inspector */ = {
+			isa = PBXGroup;
+			children = (
+				EFBDB69510C38DDBC011BFA1 /* FileBrowserView.swift */,
+				4C668EDBE8748637FF9FE86B /* GitChangesView.swift */,
+				B7ACEBC4AD5890B7FD1768EF /* InspectorPaneView.swift */,
+				A933EDF394EB71DEAE04BDDD /* TerminalPaneView.swift */,
+			);
+			name = Inspector;
+			sourceTree = "<group>";
+		};
+		F7D0B4969C98AB8E98A07259 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				184FE66AEEF025D4406C28FE /* CommandPaletteSheet.swift */,
+				C92C1ADD80C34C68AFEDA940 /* MainWorkspaceView.swift */,
+				76A306B0A3F8589FA470A0B2 /* NewSessionSheet.swift */,
+				DA107E5DF9B12478AE89A4EA /* SidebarView.swift */,
+			);
+			name = Main;
+			sourceTree = "<group>";
+		};
+		41D7EDFCDECDE12AD8CA9546 /* Permission */ = {
+			isa = PBXGroup;
+			children = (
+				8C4BF2D0AADA7E0DDE26C7E5 /* PermissionApprovalSheet.swift */,
+			);
+			name = Permission;
+			sourceTree = "<group>";
+		};
+		10EEC825F68423634341BC05 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				60132BF8EB5EB8E39E79DE30 /* SettingsView.swift */,
+			);
+			name = Settings;
+			sourceTree = "<group>";
+		};
+		57A8E19B67DDFB6BB7CA3BA8 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				299D7A62872F39C062E4851A /* OpenCodeRemoteCoreTests */,
+			);
+			name = Tests;
+			sourceTree = "<group>";
+		};
+		299D7A62872F39C062E4851A /* OpenCodeRemoteCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				6043BFD0C2CDE4756B9921FB /* OpenCodeRemoteCoreTests.swift */,
+			);
+			name = OpenCodeRemoteCoreTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BD70BACCD62A35A84E4BE59F /* OpenCodeRemoteCore-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5DF5042AE1E0D603241A2CB6;
+			buildPhases = (
+				F4F4FAA78CE8BF541B491AEC,
+			);
+			buildRules = (
+			);
+			dependencies = (
+
+			);
+			name = "OpenCodeRemoteCore-macOS";
+			productName = "OpenCodeRemoteCore-macOS";
+			productReference = 505872BCA8DD2B6D70273ACF /* libOpenCodeRemoteCore_macOS.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		3D64249522A33C55B6D51229 /* OpenCodeRemoteUI-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7AFF673FE35DD33DA066AACE;
+			buildPhases = (
+				A19956A5B758F1CC627550EE,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				27D899EF9015AF08405C0158,
+			);
+			name = "OpenCodeRemoteUI-macOS";
+			productName = "OpenCodeRemoteUI-macOS";
+			productReference = FC9440E6B7B774284B0B8C41 /* libOpenCodeRemoteUI_macOS.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		A80FB11100FC3006D682AEA2 /* OpenCodeRemote-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B5FC5939186E1388BE2393B;
+			buildPhases = (
+				D8FAFA852F80EBF03A437C89,
+				71F31D1E7510CB0B26B9A8BF,
+				B995BD6A82878EB9F413CEAF,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3DA7DD2B1E06D64EF2F51048,
+				CB97E621EAAC1A00B23342E3,
+			);
+			name = "OpenCodeRemote-macOS";
+			productName = "OpenCodeRemote-macOS";
+			productReference = 52E71F776F257100E8C60D1D /* OpenCode Remote.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4C741B4ACC948D31142674F6 /* OpenCodeRemoteCore-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1F4B8DBC7FAA99D5ADE5A3C0;
+			buildPhases = (
+				979EE35B92BC87B6DCB822D5,
+			);
+			buildRules = (
+			);
+			dependencies = (
+
+			);
+			name = "OpenCodeRemoteCore-iOS";
+			productName = "OpenCodeRemoteCore-iOS";
+			productReference = BB8FD6D894C0E134F8F8FDB2 /* libOpenCodeRemoteCore_iOS.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		61CA74036AB712419B59C137 /* OpenCodeRemoteUI-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD72832CEBF4E63EEEC51D01;
+			buildPhases = (
+				540CABC349233DD39C7C9333,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D56428221DDA9B01EB2BA4F8,
+			);
+			name = "OpenCodeRemoteUI-iOS";
+			productName = "OpenCodeRemoteUI-iOS";
+			productReference = 3F9AC494F962B3CCFFE8B7F9 /* libOpenCodeRemoteUI_iOS.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		E134ED038E97A6D4712EA0A6 /* OpenCodeRemote-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 380FC1A6F3FF006C0DD804B6;
+			buildPhases = (
+				F2CF903E1E6EE54368672371,
+				32738C438764AA702D3421DE,
+				5954374BCE3752FA568A1D12,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ECA67ACD6604E87E019C298E,
+				97FCA9A283F33C8DE6E2B9E0,
+			);
+			name = "OpenCodeRemote-iOS";
+			productName = "OpenCodeRemote-iOS";
+			productReference = 8424D9752612E26F60A788CF /* OpenCode Remote.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BA35446DF018CC5F730D278B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					A80FB11100FC3006D682AEA2 = {
+						CreatedOnToolsVersion = 14.3;
+					};
+					E134ED038E97A6D4712EA0A6 = {
+						CreatedOnToolsVersion = 14.3;
+					};
+				};
+			};
+			buildConfigurationList = 12D50B4AC6F1AAAD1AF351D9;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				zh_CN,
+				Base,
+			);
+			mainGroup = A7B712FB71E1C6B0944AB53F;
+			productRefGroup = E46AA1DB3DBB3390E5B137CF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A80FB11100FC3006D682AEA2 /* OpenCodeRemote-macOS */,
+				E134ED038E97A6D4712EA0A6 /* OpenCodeRemote-iOS */,
+				BD70BACCD62A35A84E4BE59F /* OpenCodeRemoteCore-macOS */,
+				3D64249522A33C55B6D51229 /* OpenCodeRemoteUI-macOS */,
+				4C741B4ACC948D31142674F6 /* OpenCodeRemoteCore-iOS */,
+				61CA74036AB712419B59C137 /* OpenCodeRemoteUI-iOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B995BD6A82878EB9F413CEAF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6784AF7E2F94D0354802C25F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5954374BCE3752FA568A1D12 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9A6CDC9FD706DE11007E281 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F4F4FAA78CE8BF541B491AEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A4C03690B6C7644AF2F6B80 /* AuthModels.swift in Sources */,
+				A2C4147BB6713615BFFCA4FA /* JSONValue.swift in Sources */,
+				20A5F5E75C9F27AE151D7785 /* OpenCodeModels.swift in Sources */,
+				60A901EDFF750E08364C87CB /* OpenCodeAPIClient.swift in Sources */,
+				A07C648E90082538F8C185AD /* PTYSessionController.swift in Sources */,
+				8E30EB303D6A936F9B1180DD /* SSEParser.swift in Sources */,
+				D68EC3C980EBB3A7B5FCAE3A /* BiometricLockManager.swift in Sources */,
+				3BAB3CF647D8D43477AB22CC /* CredentialStore.swift in Sources */,
+				E72E66EEC2E8D2B274DEA960 /* RiskClassifier.swift in Sources */,
+				E93B26CA92802506B6A20F75 /* AppStore.swift in Sources */,
+				2619A1366459C555A54A4A74 /* AppLogger.swift in Sources */,
+				B01438931B3BB699FC9DED14 /* DiffParser.swift in Sources */,
+				274A860122C75F424241B63B /* LocalCacheStore.swift in Sources */,
+				479A4F3BCF33937128089279 /* PermissionNotificationCenter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A19956A5B758F1CC627550EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25009D2FD1F408D61548412C /* BiometricUnlockView.swift in Sources */,
+				B2A578E4F005B270B995EBAA /* LoginView.swift in Sources */,
+				B7D0CF9F6928FE34F12AC926 /* ServerSetupView.swift in Sources */,
+				8BB5B7F268193EF62CCC1BF2 /* ChatDetailView.swift in Sources */,
+				FE5C61AFBF1A32E926708861 /* ComposerView.swift in Sources */,
+				451ABD8E2DA893701E9E8E05 /* DiffBlockView.swift in Sources */,
+				7A0440D9575E22C1E1B7D6E3 /* MessageRowView.swift in Sources */,
+				58D2A3B1EB6CC66039EB9C73 /* TodoProgressBarView.swift in Sources */,
+				CCCD3AAE2EB3B088F4B6ECF0 /* ToolCallCardView.swift in Sources */,
+				A8B64A7562CFB747049D97BC /* FileBrowserView.swift in Sources */,
+				5F94F460403D7D62FB937E6A /* GitChangesView.swift in Sources */,
+				028EC44CCADAFE3039E783E2 /* InspectorPaneView.swift in Sources */,
+				426A32224E9A511FA318FCAD /* TerminalPaneView.swift in Sources */,
+				329A8BACAFA896522C3C3223 /* CommandPaletteSheet.swift in Sources */,
+				294CDD0C9DA7B20365640FBB /* MainWorkspaceView.swift in Sources */,
+				FA17F09885B68E0E1BDCDEA7 /* NewSessionSheet.swift in Sources */,
+				4C11830DCD2031697BE14552 /* SidebarView.swift in Sources */,
+				6C9C0EF4530671BA92364434 /* PermissionApprovalSheet.swift in Sources */,
+				BA85E5C3D300B16BBD142071 /* RootView.swift in Sources */,
+				F30B1D1CD3BF441EBEEBC807 /* SettingsView.swift in Sources */,
+				896B7F28D04B6DF525A64B2B /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8FAFA852F80EBF03A437C89 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				56FB2019290BB7E4D1888E9C /* OpenCodeRemoteMainApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		979EE35B92BC87B6DCB822D5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0D120A274E31C757FAADEAB5 /* AuthModels.swift in Sources */,
+				D41F3F3A776248F0D978318C /* JSONValue.swift in Sources */,
+				32A5097D0394329EC2AC5E41 /* OpenCodeModels.swift in Sources */,
+				859BFA8D80C0CF32D4E2F200 /* OpenCodeAPIClient.swift in Sources */,
+				F3860C6BA1470D4556EAACFB /* PTYSessionController.swift in Sources */,
+				0765A8A632504161F0B50B93 /* SSEParser.swift in Sources */,
+				E634D56E7E303C964BE15D61 /* BiometricLockManager.swift in Sources */,
+				3987E06A9FD7187DE6F346AE /* CredentialStore.swift in Sources */,
+				BF056B76855A8D59F07E5E86 /* RiskClassifier.swift in Sources */,
+				4FC3B794E9C5A89A9CEC6109 /* AppStore.swift in Sources */,
+				A11B57CAB45DEEBE6CC434E8 /* AppLogger.swift in Sources */,
+				63062D44B8580DA4668EE67F /* DiffParser.swift in Sources */,
+				EE0736BF8291CE1C8DAEDE17 /* LocalCacheStore.swift in Sources */,
+				B4DEC252EFB552D9A484849F /* PermissionNotificationCenter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		540CABC349233DD39C7C9333 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				283AE1CBA713528380FC938A /* BiometricUnlockView.swift in Sources */,
+				04B0F09AE811F81040D15376 /* LoginView.swift in Sources */,
+				5AD14B23BA94D7EF4A834014 /* ServerSetupView.swift in Sources */,
+				5D52477C1938DA3B76A38557 /* ChatDetailView.swift in Sources */,
+				CF55BC7DC605CFFCABFB394A /* ComposerView.swift in Sources */,
+				E0E6E3D6E8010D11E657D418 /* DiffBlockView.swift in Sources */,
+				14618C93CD020EC1D1E522F3 /* MessageRowView.swift in Sources */,
+				F06F18D0702FFB56598E0B21 /* TodoProgressBarView.swift in Sources */,
+				1722D9698AE214C3DB54B988 /* ToolCallCardView.swift in Sources */,
+				908827F4AAA64D6F32FB5508 /* FileBrowserView.swift in Sources */,
+				3BDCF4F286EF8928AA431459 /* GitChangesView.swift in Sources */,
+				82077FD6994D51B7F04CC55F /* InspectorPaneView.swift in Sources */,
+				AF5B43A58B3561127FA6A9A4 /* TerminalPaneView.swift in Sources */,
+				6EAF65CE1D1AD2EB87AA2552 /* CommandPaletteSheet.swift in Sources */,
+				D89215F1806E9F09BF7F036A /* MainWorkspaceView.swift in Sources */,
+				79A875473C8CD881F192B0A5 /* NewSessionSheet.swift in Sources */,
+				31576CE25041EC1F2796534F /* SidebarView.swift in Sources */,
+				02FB8B0223C378283175A5AE /* PermissionApprovalSheet.swift in Sources */,
+				CD67A514F57CEF4CFF5C1E78 /* RootView.swift in Sources */,
+				F874375CF69638D3AA908321 /* SettingsView.swift in Sources */,
+				E8F6C3CF009294DC78072F54 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2CF903E1E6EE54368672371 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EDD272F071F7395A7A583EAD /* OpenCodeRemoteMainApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		27D899EF9015AF08405C0158 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BD70BACCD62A35A84E4BE59F /* OpenCodeRemoteCore-macOS */;
+			targetProxy = 7461C8BAFEEA2B7B9CE78ABC /* PBXContainerItemProxy */;
+		};
+		3DA7DD2B1E06D64EF2F51048 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BD70BACCD62A35A84E4BE59F /* OpenCodeRemoteCore-macOS */;
+			targetProxy = F2024C4A0230959E6805B461 /* PBXContainerItemProxy */;
+		};
+		CB97E621EAAC1A00B23342E3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D64249522A33C55B6D51229 /* OpenCodeRemoteUI-macOS */;
+			targetProxy = 90B842EFC86C36CBD951C76E /* PBXContainerItemProxy */;
+		};
+		D56428221DDA9B01EB2BA4F8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4C741B4ACC948D31142674F6 /* OpenCodeRemoteCore-iOS */;
+			targetProxy = EE11F0610096729EB0830221 /* PBXContainerItemProxy */;
+		};
+		ECA67ACD6604E87E019C298E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4C741B4ACC948D31142674F6 /* OpenCodeRemoteCore-iOS */;
+			targetProxy = 66C72106A44790877ACB13A2 /* PBXContainerItemProxy */;
+		};
+		97FCA9A283F33C8DE6E2B9E0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 61CA74036AB712419B59C137 /* OpenCodeRemoteUI-iOS */;
+			targetProxy = 78BDA7776AE8C5F651896CA2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E4DFC9915375C0F356140AF0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MARKETING_VERSION = 1.0.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2A65F58D43A0B54AC923B2BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MARKETING_VERSION = 1.0.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		88EE7CD6E8215BEEC19DB97C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEFINES_MODULE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_MODULE_NAME = OpenCodeRemoteCore;
+				PRODUCT_NAME = OpenCodeRemoteCore_macOS;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		A6D82A4053946F7640129F81 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEFINES_MODULE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_MODULE_NAME = OpenCodeRemoteCore;
+				PRODUCT_NAME = OpenCodeRemoteCore_macOS;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		7BF3B6DD55990B30419F0892 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEFINES_MODULE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_MODULE_NAME = OpenCodeRemoteUI;
+				PRODUCT_NAME = OpenCodeRemoteUI_macOS;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		68B2F23BA42D88DE8488A8C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEFINES_MODULE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_MODULE_NAME = OpenCodeRemoteUI;
+				PRODUCT_NAME = OpenCodeRemoteUI_macOS;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		CE3C0F403C529E2F6EE5E8C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "AppResources/OpenCodeRemote-macOS.entitlements";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "AppResources/macOS-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hang.OpenCodeRemote;
+				PRODUCT_MODULE_NAME = OpenCodeRemoteApp;
+				PRODUCT_NAME = "OpenCode Remote";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		69760B8038BD05C45AFB5512 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "AppResources/OpenCodeRemote-macOS.entitlements";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "AppResources/macOS-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hang.OpenCodeRemote;
+				PRODUCT_MODULE_NAME = OpenCodeRemoteApp;
+				PRODUCT_NAME = "OpenCode Remote";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		39DAC64101232609F5F8C979 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEFINES_MODULE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_MODULE_NAME = OpenCodeRemoteCore;
+				PRODUCT_NAME = OpenCodeRemoteCore_iOS;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6BDC3806908E5CD112C111AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEFINES_MODULE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_MODULE_NAME = OpenCodeRemoteCore;
+				PRODUCT_NAME = OpenCodeRemoteCore_iOS;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3A1D0ACF0CB77E08047F2F65 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEFINES_MODULE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_MODULE_NAME = OpenCodeRemoteUI;
+				PRODUCT_NAME = OpenCodeRemoteUI_iOS;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EF8B4F96120D678F8362AE5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEFINES_MODULE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_MODULE_NAME = OpenCodeRemoteUI;
+				PRODUCT_NAME = OpenCodeRemoteUI_iOS;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3A4081AFB4C2A69B1CD7E22D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "AppResources/iOS-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.hang.OpenCodeRemote.ios;
+				PRODUCT_MODULE_NAME = OpenCodeRemoteApp;
+				PRODUCT_NAME = "OpenCode Remote";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		167D88945C609E55611E2002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "AppResources/iOS-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.hang.OpenCodeRemote.ios;
+				PRODUCT_MODULE_NAME = OpenCodeRemoteApp;
+				PRODUCT_NAME = "OpenCode Remote";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		12D50B4AC6F1AAAD1AF351D9 /* Build configuration list for PBXProject */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4DFC9915375C0F356140AF0 /* Debug */,
+				2A65F58D43A0B54AC923B2BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5DF5042AE1E0D603241A2CB6 /* Build configuration list for OpenCodeRemoteCore-macOS */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88EE7CD6E8215BEEC19DB97C /* Debug */,
+				A6D82A4053946F7640129F81 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7AFF673FE35DD33DA066AACE /* Build configuration list for OpenCodeRemoteUI-macOS */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7BF3B6DD55990B30419F0892 /* Debug */,
+				68B2F23BA42D88DE8488A8C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B5FC5939186E1388BE2393B /* Build configuration list for OpenCodeRemote-macOS */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CE3C0F403C529E2F6EE5E8C4 /* Debug */,
+				69760B8038BD05C45AFB5512 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1F4B8DBC7FAA99D5ADE5A3C0 /* Build configuration list for OpenCodeRemoteCore-iOS */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39DAC64101232609F5F8C979 /* Debug */,
+				6BDC3806908E5CD112C111AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AD72832CEBF4E63EEEC51D01 /* Build configuration list for OpenCodeRemoteUI-iOS */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A1D0ACF0CB77E08047F2F65 /* Debug */,
+				EF8B4F96120D678F8362AE5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		380FC1A6F3FF006C0DD804B6 /* Build configuration list for OpenCodeRemote-iOS */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A4081AFB4C2A69B1CD7E22D /* Debug */,
+				167D88945C609E55611E2002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BA35446DF018CC5F730D278B /* Project object */;
+}

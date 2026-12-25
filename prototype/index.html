@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>OpenCode Remote · 原型</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<!-- 原型导航 -->
+<aside class="proto-nav">
+  <div class="proto-brand"><span class="logo">◆</span> OpenCode Remote<small>原型 v1.0 · 对应 PRD v1.0</small></div>
+  <div class="proto-group">设备</div>
+  <div class="seg" id="deviceSeg">
+    <button data-device="mac" class="on">macOS</button>
+    <button data-device="ios">iPhone</button>
+  </div>
+  <div class="proto-group">页面</div>
+  <nav id="screenNav">
+    <a data-screen="setup">① 服务器配置 <em>AUTH-01</em></a>
+    <a data-screen="login">② 登录 <em>AUTH-02</em></a>
+    <a data-screen="totp">③ 二次验证 <em>AUTH-03</em></a>
+    <a data-screen="unlock">④ 生物识别解锁 <em>AUTH-05</em></a>
+    <a data-screen="main" class="on">⑤ 主界面 · 对话 <em>CHAT</em></a>
+    <a data-screen="perm">⑥ 权限审批 <em>PERM</em></a>
+    <a data-screen="files">⑦ 文件浏览 <em>FILE</em></a>
+    <a data-screen="git">⑧ Git 改动 <em>VCS</em></a>
+    <a data-screen="term">⑨ 终端 <em>TERM</em></a>
+    <a data-screen="settings">⑩ 设置 <em>SET</em></a>
+  </nav>
+  <div class="proto-group">主题</div>
+  <div class="seg" id="themeSeg">
+    <button data-theme="dark" class="on">深色</button>
+    <button data-theme="light">浅色</button>
+  </div>
+  <p class="proto-tip">提示：可交互。登录页点"登录"会进入下一步；对话页可以输入消息体验模拟流式输出；⌘K 打开命令面板。</p>
+</aside>
+
+<main class="stage">
+  <div id="device" class="device mac"></div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

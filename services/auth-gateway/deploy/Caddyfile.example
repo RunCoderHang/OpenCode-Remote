@@ -1,0 +1,18 @@
+# 当你准备好域名（例如 oc.yourdomain.com）并把 A 记录解析到你的服务器公网 IP 后：
+# 1. 将本文件复制到服务器 /etc/caddy/Caddyfile（把 oc.yourdomain.com 换成你的真实域名）
+# 2. 在服务器 /etc/opencode/gateway.env 中将 TRUST_PROXY=false 改为 TRUST_PROXY=true 并执行 systemctl restart opencode-gateway
+# 3. 在阿里云安全组放行 TCP 443（首次申请证书时临时放行 TCP 80）
+# 4. 执行 systemctl reload caddy，客户端服务器地址改为 https://oc.yourdomain.com 即可免隧道直连
+
+oc.yourdomain.com {
+    encode zstd gzip
+
+    request_body {
+        max_size 25MB
+    }
+
+    reverse_proxy 127.0.0.1:8080 {
+        # 禁用缓冲，确保 /api/event SSE 流式 token 零延迟推出
+        flush_interval -1
+    }
+}
